@@ -1,0 +1,13 @@
+# .NET
+bin/
+obj/
+
+# Frontend
+src/stackfm-client/node_modules/
+src/stackfm-client/dist/
+publish/
+
+# OS/editor
+.DS_Store
+*.swp
+*.swo
